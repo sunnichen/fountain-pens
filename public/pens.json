@@ -1,0 +1,23 @@
+{
+  "items": [
+    { "id": "1", "name": "Platinum Preppy", "brand": "Platinum", "model": "Preppy", "country": "Japan", "popularUse": "Budget everyday writing and testing new inks", "cost": "$" },
+    { "id": "2", "name": "Jinhao 9019", "brand": "Jinhao", "model": "9019", "country": "China", "popularUse": "Affordable first pen with a big, comfortable grip", "cost": "$" },
+    { "id": "3", "name": "Pilot Metropolitan", "brand": "Pilot", "model": "Metropolitan", "country": "Japan", "popularUse": "Everyday carry and office writing", "cost": "$" },
+    { "id": "4", "name": "Lamy Safari", "brand": "Lamy", "model": "Safari", "country": "Germany", "popularUse": "Beginners, students and daily note-taking", "cost": "$" },
+    { "id": "5", "name": "Kaweco Sport", "brand": "Kaweco", "model": "Sport", "country": "Germany", "popularUse": "Pocket pen for travel and quick notes", "cost": "$" },
+    { "id": "6", "name": "TWSBI Eco", "brand": "TWSBI", "model": "Eco", "country": "Taiwan", "popularUse": "Large ink capacity for journaling and long writing sessions", "cost": "$" },
+    { "id": "7", "name": "TWSBI Diamond 580", "brand": "TWSBI", "model": "Diamond 580", "country": "Taiwan", "popularUse": "Clear demonstrator for ink enthusiasts and daily writing", "cost": "$$" },
+    { "id": "8", "name": "Lamy Studio", "brand": "Lamy", "model": "Studio", "country": "Germany", "popularUse": "Professional desk pen with a modern design", "cost": "$$" },
+    { "id": "9", "name": "Cross Century II", "brand": "Cross", "model": "Century II", "country": "United States", "popularUse": "Business writing and gifts", "cost": "$$" },
+    { "id": "10", "name": "Esterbrook JR", "brand": "Esterbrook", "model": "JR", "country": "United States", "popularUse": "Vintage-style pen for everyday and casual writing", "cost": "$$" },
+    { "id": "11", "name": "Pilot Vanishing Point", "brand": "Pilot", "model": "Vanishing Point", "country": "Japan", "popularUse": "Retractable pen for fast note-taking", "cost": "$$$" },
+    { "id": "12", "name": "Parker Sonnet", "brand": "Parker", "model": "Sonnet", "country": "United Kingdom", "popularUse": "Executive pen for the office and formal signing", "cost": "$$$" },
+    { "id": "13", "name": "Waterman Hémisphère", "brand": "Waterman", "model": "Hémisphère", "country": "France", "popularUse": "Elegant everyday pen for correspondence", "cost": "$$$" },
+    { "id": "14", "name": "Lamy 2000", "brand": "Lamy", "model": "2000", "country": "Germany", "popularUse": "Classic Bauhaus design for daily writing", "cost": "$$$" },
+    { "id": "15", "name": "Platinum 3776 Century", "brand": "Platinum", "model": "3776 Century", "country": "Japan", "popularUse": "Smooth gold-nib pen for daily writing", "cost": "$$$" },
+    { "id": "16", "name": "Sailor Pro Gear Slim", "brand": "Sailor", "model": "Pro Gear Slim", "country": "Japan", "popularUse": "Fine, precise writing and detailed note-taking", "cost": "$$$" },
+    { "id": "17", "name": "Pelikan Souverän M800", "brand": "Pelikan", "model": "Souverän M800", "country": "Germany", "popularUse": "Long writing sessions and journaling", "cost": "$$$$" },
+    { "id": "18", "name": "Montblanc Meisterstück 149", "brand": "Montblanc", "model": "Meisterstück 149", "country": "Germany", "popularUse": "Signing important documents and executive gifts", "cost": "$$$$" },
+    { "id": "19", "name": "Aurora 88", "brand": "Aurora", "model": "88", "country": "Italy", "popularUse": "Collectors and special-occasion writing", "cost": "$$$$" }
+  ]
+}
