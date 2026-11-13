@@ -35,6 +35,9 @@ export const REMOTE_DATASOURCE_REGISTRY: RemoteDatasourceDefinition[] = [
       { path: "bodyMaterial", description: "Body material" },
       { path: "highlights", description: "Highlights" },
       { path: "goodToKnow", description: "Good to know" },
+      { path: "quote", description: "Sample customer quote (fictional)" },
+      { path: "quoteAuthor", description: "Quote author (fictional)" },
+      { path: "quoteRole", description: "Quote author role (fictional)" },
     ],
   },
   {

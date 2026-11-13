@@ -12,7 +12,10 @@
     "nib": "Steel, typically EF, F or M",
     "bodyMaterial": "Lightweight plastic",
     "highlights": "Very low price; reliable and easy to use; great for trying inks",
-    "goodToKnow": "The plastic body is light and the cap is simple, so it feels basic compared with pricier pens."
+    "goodToKnow": "The plastic body is light and the cap is simple, so it feels basic compared with pricier pens.",
+    "quote": "I keep a few of these in my desk drawer just to try new inks. At this price I never worry about losing one.",
+    "quoteAuthor": "Maya R.",
+    "quoteRole": "Ink hobbyist"
   },
   {
     "id": "2",
@@ -27,7 +30,10 @@
     "nib": "Steel, typically F or M",
     "bodyMaterial": "Resin or metal, depending on the version",
     "highlights": "Generous size; strong value for the price",
-    "goodToKnow": "Quality can vary between individual pens, and the nib may need a little adjustment."
+    "goodToKnow": "Quality can vary between individual pens, and the nib may need a little adjustment.",
+    "quote": "Surprisingly hefty and comfortable. I use it every morning for journaling and it hasn't let me down.",
+    "quoteAuthor": "Daniel K.",
+    "quoteRole": "Journal writer"
   },
   {
     "id": "3",
@@ -42,7 +48,10 @@
     "nib": "Steel, typically F or M",
     "bodyMaterial": "Brass",
     "highlights": "Smooth, reliable nib; sturdy metal body; widely available",
-    "goodToKnow": "The slim body can feel small for people with large hands."
+    "goodToKnow": "The slim body can feel small for people with large hands.",
+    "quote": "My first fountain pen and still my daily pen at the office. It just works.",
+    "quoteAuthor": "Priya S.",
+    "quoteRole": "Project manager"
   },
   {
     "id": "4",
@@ -57,7 +66,10 @@
     "nib": "Steel, in a range from EF to broad plus italic sizes; nibs are easy to swap",
     "bodyMaterial": "ABS plastic",
     "highlights": "Durable; nibs are interchangeable; many colours",
-    "goodToKnow": "The triangular grip suits some hands better than others."
+    "goodToKnow": "The triangular grip suits some hands better than others.",
+    "quote": "I got this in school and never went back to ballpoints. The grip makes my handwriting neater.",
+    "quoteAuthor": "Tomás L.",
+    "quoteRole": "Graduate student"
   },
   {
     "id": "5",
@@ -72,7 +84,10 @@
     "nib": "Steel, in several sizes",
     "bodyMaterial": "ABS plastic, aluminium or brass, depending on the version",
     "highlights": "Fits in a pocket; very portable; many materials and colours",
-    "goodToKnow": "Short cartridges hold little ink, and the pen is small unposted."
+    "goodToKnow": "Short cartridges hold little ink, and the pen is small unposted.",
+    "quote": "It lives in my jacket pocket. When I pull it out and post the cap, it becomes a proper pen.",
+    "quoteAuthor": "Elena V.",
+    "quoteRole": "Travelling photographer"
   },
   {
     "id": "6",
@@ -87,7 +102,10 @@
     "nib": "Steel, in a range of sizes",
     "bodyMaterial": "Clear plastic",
     "highlights": "Large ink capacity; easy to clean and maintain; strong value",
-    "goodToKnow": "The clear body shows ink stains over time."
+    "goodToKnow": "The clear body shows ink stains over time.",
+    "quote": "I love seeing the ink slosh around. One fill lasts me nearly a month of notes.",
+    "quoteAuthor": "Chris B.",
+    "quoteRole": "Software engineer"
   },
   {
     "id": "7",
@@ -102,7 +120,10 @@
     "nib": "Steel, in several sizes",
     "bodyMaterial": "Clear plastic, with metal trim",
     "highlights": "Large ink capacity; clear body; comfortable for longer sessions",
-    "goodToKnow": "A larger, heavier pen than some entry-level options."
+    "goodToKnow": "A larger, heavier pen than some entry-level options.",
+    "quote": "Comfortable for long writing sessions, and the clear barrel makes refilling a pleasure.",
+    "quoteAuthor": "Aisha M.",
+    "quoteRole": "Novelist"
   },
   {
     "id": "8",
@@ -117,7 +138,10 @@
     "nib": "Steel, in a range of sizes; nibs are easy to swap",
     "bodyMaterial": "Metal or lacquered finishes, depending on the version",
     "highlights": "Modern styling; solid build; shares nibs with the Safari",
-    "goodToKnow": "The clip and body shape are a matter of taste."
+    "goodToKnow": "The clip and body shape are a matter of taste.",
+    "quote": "It looks sharp on my desk and feels solid. Clients notice it when I sign contracts.",
+    "quoteAuthor": "Jonas H.",
+    "quoteRole": "Architect"
   },
   {
     "id": "9",
@@ -132,7 +156,10 @@
     "nib": "Steel or gold, depending on the version",
     "bodyMaterial": "Metal, with lacquer or chrome finishes",
     "highlights": "Dignified, durable design; a well-known gift pen",
-    "goodToKnow": "Uses Cross's own cartridges and converters."
+    "goodToKnow": "Uses Cross's own cartridges and converters.",
+    "quote": "A classic that never feels out of place in a meeting. I bought one for my father too.",
+    "quoteAuthor": "Rebecca T.",
+    "quoteRole": "Account director"
   },
   {
     "id": "10",
@@ -147,7 +174,10 @@
     "nib": "Steel, in several sizes; nib units are interchangeable",
     "bodyMaterial": "Resin",
     "highlights": "Interchangeable nibs; retro look; good value",
-    "goodToKnow": "The pen is on the small side."
+    "goodToKnow": "The pen is on the small side.",
+    "quote": "Retro looks and a nib that I swapped for a broader one. Great value for a pen this charming.",
+    "quoteAuthor": "Oliver P.",
+    "quoteRole": "Calligraphy student"
   },
   {
     "id": "11",
@@ -162,7 +192,10 @@
     "nib": "Gold, in a range of sizes",
     "bodyMaterial": "Metal",
     "highlights": "Quick one-handed use; convenient for quick notes",
-    "goodToKnow": "The clip sits near the nib, which some people find awkward."
+    "goodToKnow": "The clip sits near the nib, which some people find awkward.",
+    "quote": "One click and I'm writing. Perfect for jotting notes between patients.",
+    "quoteAuthor": "Dr. Nadia F.",
+    "quoteRole": "Physician"
   },
   {
     "id": "12",
@@ -177,7 +210,10 @@
     "nib": "Steel or gold, depending on the version",
     "bodyMaterial": "Metal, with lacquer or chrome finishes",
     "highlights": "Professional look; solid construction",
-    "goodToKnow": "Sizes and finishes vary, so check the model details when buying."
+    "goodToKnow": "Sizes and finishes vary, so check the model details when buying.",
+    "quote": "A pen that feels professional without being flashy. It's my go-to for signing documents.",
+    "quoteAuthor": "Marcus D.",
+    "quoteRole": "Lawyer"
   },
   {
     "id": "13",
@@ -192,7 +228,10 @@
     "nib": "Steel or gold, depending on the version",
     "bodyMaterial": "Metal, with lacquer or chrome finishes",
     "highlights": "Elegant; a long-established brand",
-    "goodToKnow": "Check which nib the specific version has."
+    "goodToKnow": "Check which nib the specific version has.",
+    "quote": "Elegant and smooth. I write thank-you letters with it and people comment on the handwriting.",
+    "quoteAuthor": "Sophie A.",
+    "quoteRole": "Event planner"
   },
   {
     "id": "14",
@@ -207,7 +246,10 @@
     "nib": "Gold, partially hooded",
     "bodyMaterial": "Makrolon (a reinforced plastic) and stainless steel",
     "highlights": "Distinctive design; large ink capacity; a smooth gold nib",
-    "goodToKnow": "Posted vs unposted weight differs; the finish shows scratches."
+    "goodToKnow": "Posted vs unposted weight differs; the finish shows scratches.",
+    "quote": "The design is timeless and the nib is wonderfully smooth. It's the pen I'd keep if I could only keep one.",
+    "quoteAuthor": "Henrik W.",
+    "quoteRole": "Product designer"
   },
   {
     "id": "15",
@@ -222,7 +264,10 @@
     "nib": "Gold",
     "bodyMaterial": "Resin",
     "highlights": "Cap keeps ink from drying out; smooth nib; good value for a gold nib",
-    "goodToKnow": "Converter capacity is modest."
+    "goodToKnow": "Converter capacity is modest.",
+    "quote": "The cap really does keep the ink from drying. I can leave it for weeks and it writes at once.",
+    "quoteAuthor": "Yuki N.",
+    "quoteRole": "Translator"
   },
   {
     "id": "16",
@@ -237,7 +282,10 @@
     "nib": "Gold",
     "bodyMaterial": "Resin",
     "highlights": "Precise, smooth nibs; slim and light",
-    "goodToKnow": "The slim body won't suit everyone."
+    "goodToKnow": "The slim body won't suit everyone.",
+    "quote": "Slim and precise. I do all my fine note-taking with it and enjoy every line.",
+    "quoteAuthor": "Grace O.",
+    "quoteRole": "Researcher"
   },
   {
     "id": "17",
@@ -252,7 +300,10 @@
     "nib": "Gold",
     "bodyMaterial": "Resin",
     "highlights": "Large ink capacity; comfortable for long sessions; iconic styling",
-    "goodToKnow": "Larger and more expensive than most pens."
+    "goodToKnow": "Larger and more expensive than most pens.",
+    "quote": "I write for hours with this pen and my hand never tires. The ink window is a lovely touch.",
+    "quoteAuthor": "Leo C.",
+    "quoteRole": "Editor"
   },
   {
     "id": "18",
@@ -267,7 +318,10 @@
     "nib": "Gold",
     "bodyMaterial": "Precious resin",
     "highlights": "Prestigious; large ink capacity; a smooth gold nib",
-    "goodToKnow": "High price; a large, heavy pen."
+    "goodToKnow": "High price; a large, heavy pen.",
+    "quote": "I bought it to mark a big milestone. Signing with it still feels like an occasion.",
+    "quoteAuthor": "Isabelle G.",
+    "quoteRole": "Company founder"
   },
   {
     "id": "19",
@@ -282,6 +336,9 @@
     "nib": "Gold",
     "bodyMaterial": "Resin",
     "highlights": "Collectable; classic Italian design; a smooth gold nib",
-    "goodToKnow": "High price; harder to find in shops."
+    "goodToKnow": "High price; harder to find in shops.",
+    "quote": "A beautiful pen with real character. Every time I use it, it feels like a small ceremony.",
+    "quoteAuthor": "Paolo B.",
+    "quoteRole": "Collector"
   }
 ]
