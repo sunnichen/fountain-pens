@@ -2,6 +2,42 @@ import type { RemoteDatasourceDefinition } from "@pantheon-systems/puck-css/serv
 
 export const REMOTE_DATASOURCE_REGISTRY: RemoteDatasourceDefinition[] = [
   {
+    id: "pens_list",
+    label: "Fountain Pen List",
+    description: "Types of fountain pens available to browse (data/pens.json).",
+    resolution: "Loaded on every request.",
+    fields: [
+      { path: "items", description: "Array of pens. Use `{{ pens_list.items }}` to hydrate list/card blocks." },
+      { path: "items[].id", description: "Pen id (used in /pens/:id)" },
+      { path: "items[].name", description: "Pen name" },
+      { path: "items[].brand", description: "Brand" },
+      { path: "items[].model", description: "Model" },
+      { path: "items[].country", description: "Country of origin" },
+      { path: "items[].popularUse", description: "Popular use" },
+      { path: "items[].cost", description: "Cost ($ to $$$$)" },
+    ],
+  },
+  {
+    id: "pen",
+    label: "Fountain Pen Detail",
+    description: "Details for one fountain pen, chosen by the :id route param (for example /pens/4).",
+    resolution: "Query `?id=<n>`, then the editor's saved preview id, then the `:id` route param.",
+    fields: [
+      { path: "name", description: "Pen name" },
+      { path: "brand", description: "Brand" },
+      { path: "model", description: "Model" },
+      { path: "country", description: "Country of origin" },
+      { path: "cost", description: "Cost ($ to $$$$)" },
+      { path: "popularUse", description: "Popular use" },
+      { path: "overview", description: "Overview" },
+      { path: "fillingSystem", description: "Filling system" },
+      { path: "nib", description: "Nib" },
+      { path: "bodyMaterial", description: "Body material" },
+      { path: "highlights", description: "Highlights" },
+      { path: "goodToKnow", description: "Good to know" },
+    ],
+  },
+  {
     id: "swapi",
     label: "Star Wars character detail",
     description:
