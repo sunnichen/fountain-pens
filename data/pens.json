@@ -15,7 +15,8 @@
     "goodToKnow": "The plastic body is light and the cap is simple, so it feels basic compared with pricier pens.",
     "quote": "I keep a few of these in my desk drawer just to try new inks. At this price I never worry about losing one.",
     "quoteAuthor": "Maya R.",
-    "quoteRole": "Ink hobbyist"
+    "quoteRole": "Ink hobbyist",
+    "slug": "platinum-preppy"
   },
   {
     "id": "2",
@@ -33,7 +34,8 @@
     "goodToKnow": "Quality can vary between individual pens, and the nib may need a little adjustment.",
     "quote": "Surprisingly hefty and comfortable. I use it every morning for journaling and it hasn't let me down.",
     "quoteAuthor": "Daniel K.",
-    "quoteRole": "Journal writer"
+    "quoteRole": "Journal writer",
+    "slug": "jinhao-9019"
   },
   {
     "id": "3",
@@ -51,7 +53,8 @@
     "goodToKnow": "The slim body can feel small for people with large hands.",
     "quote": "My first fountain pen and still my daily pen at the office. It just works.",
     "quoteAuthor": "Priya S.",
-    "quoteRole": "Project manager"
+    "quoteRole": "Project manager",
+    "slug": "pilot-metropolitan"
   },
   {
     "id": "4",
@@ -69,7 +72,8 @@
     "goodToKnow": "The triangular grip suits some hands better than others.",
     "quote": "I got this in school and never went back to ballpoints. The grip makes my handwriting neater.",
     "quoteAuthor": "Tomás L.",
-    "quoteRole": "Graduate student"
+    "quoteRole": "Graduate student",
+    "slug": "lamy-safari"
   },
   {
     "id": "5",
@@ -87,7 +91,8 @@
     "goodToKnow": "Short cartridges hold little ink, and the pen is small unposted.",
     "quote": "It lives in my jacket pocket. When I pull it out and post the cap, it becomes a proper pen.",
     "quoteAuthor": "Elena V.",
-    "quoteRole": "Travelling photographer"
+    "quoteRole": "Travelling photographer",
+    "slug": "kaweco-sport"
   },
   {
     "id": "6",
@@ -105,7 +110,8 @@
     "goodToKnow": "The clear body shows ink stains over time.",
     "quote": "I love seeing the ink slosh around. One fill lasts me nearly a month of notes.",
     "quoteAuthor": "Chris B.",
-    "quoteRole": "Software engineer"
+    "quoteRole": "Software engineer",
+    "slug": "twsbi-eco"
   },
   {
     "id": "7",
@@ -123,7 +129,8 @@
     "goodToKnow": "A larger, heavier pen than some entry-level options.",
     "quote": "Comfortable for long writing sessions, and the clear barrel makes refilling a pleasure.",
     "quoteAuthor": "Aisha M.",
-    "quoteRole": "Novelist"
+    "quoteRole": "Novelist",
+    "slug": "twsbi-diamond-580"
   },
   {
     "id": "8",
@@ -141,7 +148,8 @@
     "goodToKnow": "The clip and body shape are a matter of taste.",
     "quote": "It looks sharp on my desk and feels solid. Clients notice it when I sign contracts.",
     "quoteAuthor": "Jonas H.",
-    "quoteRole": "Architect"
+    "quoteRole": "Architect",
+    "slug": "lamy-studio"
   },
   {
     "id": "9",
@@ -159,7 +167,8 @@
     "goodToKnow": "Uses Cross's own cartridges and converters.",
     "quote": "A classic that never feels out of place in a meeting. I bought one for my father too.",
     "quoteAuthor": "Rebecca T.",
-    "quoteRole": "Account director"
+    "quoteRole": "Account director",
+    "slug": "cross-century-ii"
   },
   {
     "id": "10",
@@ -177,7 +186,8 @@
     "goodToKnow": "The pen is on the small side.",
     "quote": "Retro looks and a nib that I swapped for a broader one. Great value for a pen this charming.",
     "quoteAuthor": "Oliver P.",
-    "quoteRole": "Calligraphy student"
+    "quoteRole": "Calligraphy student",
+    "slug": "esterbrook-jr"
   },
   {
     "id": "11",
@@ -195,7 +205,8 @@
     "goodToKnow": "The clip sits near the nib, which some people find awkward.",
     "quote": "One click and I'm writing. Perfect for jotting notes between patients.",
     "quoteAuthor": "Dr. Nadia F.",
-    "quoteRole": "Physician"
+    "quoteRole": "Physician",
+    "slug": "pilot-vanishing-point"
   },
   {
     "id": "12",
@@ -213,7 +224,8 @@
     "goodToKnow": "Sizes and finishes vary, so check the model details when buying.",
     "quote": "A pen that feels professional without being flashy. It's my go-to for signing documents.",
     "quoteAuthor": "Marcus D.",
-    "quoteRole": "Lawyer"
+    "quoteRole": "Lawyer",
+    "slug": "parker-sonnet"
   },
   {
     "id": "13",
@@ -231,7 +243,8 @@
     "goodToKnow": "Check which nib the specific version has.",
     "quote": "Elegant and smooth. I write thank-you letters with it and people comment on the handwriting.",
     "quoteAuthor": "Sophie A.",
-    "quoteRole": "Event planner"
+    "quoteRole": "Event planner",
+    "slug": "waterman-hemisphere"
   },
   {
     "id": "14",
@@ -249,7 +262,8 @@
     "goodToKnow": "Posted vs unposted weight differs; the finish shows scratches.",
     "quote": "The design is timeless and the nib is wonderfully smooth. It's the pen I'd keep if I could only keep one.",
     "quoteAuthor": "Henrik W.",
-    "quoteRole": "Product designer"
+    "quoteRole": "Product designer",
+    "slug": "lamy-2000"
   },
   {
     "id": "15",
@@ -267,7 +281,8 @@
     "goodToKnow": "Converter capacity is modest.",
     "quote": "The cap really does keep the ink from drying. I can leave it for weeks and it writes at once.",
     "quoteAuthor": "Yuki N.",
-    "quoteRole": "Translator"
+    "quoteRole": "Translator",
+    "slug": "platinum-3776-century"
   },
   {
     "id": "16",
@@ -285,7 +300,8 @@
     "goodToKnow": "The slim body won't suit everyone.",
     "quote": "Slim and precise. I do all my fine note-taking with it and enjoy every line.",
     "quoteAuthor": "Grace O.",
-    "quoteRole": "Researcher"
+    "quoteRole": "Researcher",
+    "slug": "sailor-pro-gear-slim"
   },
   {
     "id": "17",
@@ -303,7 +319,8 @@
     "goodToKnow": "Larger and more expensive than most pens.",
     "quote": "I write for hours with this pen and my hand never tires. The ink window is a lovely touch.",
     "quoteAuthor": "Leo C.",
-    "quoteRole": "Editor"
+    "quoteRole": "Editor",
+    "slug": "pelikan-souveran-m800"
   },
   {
     "id": "18",
@@ -321,7 +338,8 @@
     "goodToKnow": "High price; a large, heavy pen.",
     "quote": "I bought it to mark a big milestone. Signing with it still feels like an occasion.",
     "quoteAuthor": "Isabelle G.",
-    "quoteRole": "Company founder"
+    "quoteRole": "Company founder",
+    "slug": "montblanc-meisterstuck-149"
   },
   {
     "id": "19",
@@ -339,6 +357,7 @@
     "goodToKnow": "High price; harder to find in shops.",
     "quote": "A beautiful pen with real character. Every time I use it, it feels like a small ceremony.",
     "quoteAuthor": "Paolo B.",
-    "quoteRole": "Collector"
+    "quoteRole": "Collector",
+    "slug": "aurora-88"
   }
 ]

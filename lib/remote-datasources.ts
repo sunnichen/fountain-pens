@@ -9,6 +9,7 @@ export const REMOTE_DATASOURCE_REGISTRY: RemoteDatasourceDefinition[] = [
     fields: [
       { path: "items", description: "Array of pens. Use `{{ pens_list.items }}` to hydrate list/card blocks." },
       { path: "items[].id", description: "Pen id (used in /pens/:id)" },
+      { path: "items[].slug", description: "URL slug (used in /pen/<slug>)" },
       { path: "items[].name", description: "Pen name" },
       { path: "items[].brand", description: "Brand" },
       { path: "items[].model", description: "Model" },
@@ -23,6 +24,7 @@ export const REMOTE_DATASOURCE_REGISTRY: RemoteDatasourceDefinition[] = [
     description: "Details for one fountain pen, chosen by the :id route param (for example /pens/4).",
     resolution: "Query `?id=<n>`, then the editor's saved preview id, then the `:id` route param.",
     fields: [
+      { path: "slug", description: "URL slug" },
       { path: "name", description: "Pen name" },
       { path: "brand", description: "Brand" },
       { path: "model", description: "Model" },
