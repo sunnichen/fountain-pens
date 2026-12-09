@@ -1,5 +1,5 @@
 import * as React from "react";
-import { type Slot } from "@puckeditor/core";
+import type { Slot } from "@puckeditor/core";
 import "./container.css";
 
 export interface ContainerProps {

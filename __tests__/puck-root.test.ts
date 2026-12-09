@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { createSeoRootFields } from "@pantheon-systems/puck-css/seo";
+import { createSeoRootFields } from "@pantheon-systems/p1-next-sdk/blocks";
 import { puckRoot } from "../components/puck/root";
 
 /**
  * The root config composes the page-metadata fields rather than declaring them.
  *
- * The field set and its placeholder chains are tested in puck-css, which owns
+ * The field set and its placeholder chains are tested in the P1 SDK, which owns
  * the `root.props._meta` shape they write. What matters here is that this
  * template keeps composing them — and that title, description and the render
  * wrapper stay the site's own, so branding remains forkable.
@@ -25,7 +25,7 @@ describe("puckRoot", () => {
     expect(fields.description).toEqual({ type: "textarea" });
   });
 
-  it("takes the metadata field set from puck-css", () => {
+  it("takes the metadata field set from the P1 SDK", () => {
     expect(fields._meta).toEqual(createSeoRootFields()._meta);
   });
 
