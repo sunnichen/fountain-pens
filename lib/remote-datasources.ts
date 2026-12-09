@@ -1,4 +1,4 @@
-import type { RemoteDatasourceDefinition } from "@pantheon-systems/puck-css/server";
+import type { RemoteDatasourceDefinition } from "@pantheon-systems/p1-next-sdk/server";
 
 export const REMOTE_DATASOURCE_REGISTRY: RemoteDatasourceDefinition[] = [
   {

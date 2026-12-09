@@ -1,7 +1,7 @@
 import type {
   RemoteDatasourceFetcher,
   RemoteDatasourceFetcherParams,
-} from "@pantheon-systems/puck-css/server";
+} from "@pantheon-systems/p1-next-sdk/server";
 import { getFirstValue, savedValue } from "./fetcher-helpers";
 
 const SWAPI_BASE = "https://swapi.info/api";

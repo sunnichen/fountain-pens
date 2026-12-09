@@ -4,3 +4,9 @@ allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+minimumReleaseAgeExclude:
+  - '@pantheon-systems/css-client@0.32.0'
+  - '@pantheon-systems/p1-ai-chat@0.12.0'
+  - '@pantheon-systems/p1-content-validator@2.7.0'
+  - '@pantheon-systems/p1-next-sdk@0.32.0'
+  - '@pantheon-systems/puck-css@0.32.0'

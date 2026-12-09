@@ -1,7 +1,8 @@
 import { createRequire } from "module";
+import { withP1 } from "@pantheon-systems/p1-next-sdk/config";
 const require = createRequire(import.meta.url);
 
-export default {
+export default withP1({
   reactStrictMode: true,
   experimental: {
     staleTimes: {
@@ -9,8 +10,6 @@ export default {
     },
   },
   transpilePackages: [
-    "@pantheon-systems/css-client",
-    "@pantheon-systems/puck-css",
     "@pantheon-systems/p1-next-sdk",
   ],
   turbopack: {},
@@ -21,4 +20,4 @@ export default {
     };
     return config;
   },
-};
+});

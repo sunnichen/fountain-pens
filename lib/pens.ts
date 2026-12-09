@@ -1,7 +1,7 @@
 import type {
   RemoteDatasourceFetcher,
   RemoteDatasourceFetcherParams,
-} from "@pantheon-systems/puck-css/server";
+} from "@pantheon-systems/p1-next-sdk/server";
 import pensData from "../data/pens.json";
 import { getFirstValue, savedValue } from "./fetcher-helpers";
 
